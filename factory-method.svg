@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="749" height="567" viewBox="0 0 749 567">
+<title>Фабричний метод для букетів</title>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="triangle" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="white" stroke="#192941"/></marker><marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11" fill="none" stroke="#192941"/></marker></defs>
+<polyline points="277,65 465,65" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<polyline points="151,180 151,112" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="25,345 12,345 12,85 25,85" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="25,480 3,480 3,57 25,57" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="591,180 591,112" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="717,344 740,344 740,83 717,83" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="717,480 752,480 752,57 717,57" fill="none" stroke="#192941" stroke-width="1.5" marker-end="url(#triangle)"/>
+<polyline points="277,209 465,209" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<polyline points="277,345 465,345" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<polyline points="277,480 465,480" fill="none" stroke="#192941" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<rect x="25" y="25" width="252" height="87" fill="#f3f7fc" stroke="#192941"/>
+<path d="M25 61h252" stroke="#192941"/>
+<text x="151" y="48" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">«abstract» Florist</text>
+<text x="35" y="80" font-family="Segoe UI, sans-serif" font-size="13">+ PrepareOrder(): Bouquet</text>
+<text x="35" y="101" font-family="Segoe UI, sans-serif" font-size="13"># CreateBouquet(): Bouquet</text>
+<rect x="465" y="25" width="252" height="87" fill="#f3f7fc" stroke="#192941"/>
+<path d="M465 61h252" stroke="#192941"/>
+<text x="591" y="48" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">«abstract» Bouquet</text>
+<text x="475" y="80" font-family="Segoe UI, sans-serif" font-size="13">+ Name: string</text>
+<text x="475" y="101" font-family="Segoe UI, sans-serif" font-size="13">+ Flowers: string</text>
+<rect x="25" y="180" width="252" height="66" fill="#f3f7fc" stroke="#192941"/>
+<path d="M25 216h252" stroke="#192941"/>
+<text x="151" y="203" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">BirthdayFlorist</text>
+<text x="35" y="235" font-family="Segoe UI, sans-serif" font-size="13"># CreateBouquet(): Bouquet</text>
+<rect x="465" y="180" width="252" height="45" fill="#f3f7fc" stroke="#192941"/>
+<path d="M465 216h252" stroke="#192941"/>
+<text x="591" y="203" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">BirthdayBouquet</text>
+<rect x="25" y="315" width="252" height="66" fill="#f3f7fc" stroke="#192941"/>
+<path d="M25 351h252" stroke="#192941"/>
+<text x="151" y="338" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">WeddingFlorist</text>
+<text x="35" y="370" font-family="Segoe UI, sans-serif" font-size="13"># CreateBouquet(): Bouquet</text>
+<rect x="465" y="315" width="252" height="45" fill="#f3f7fc" stroke="#192941"/>
+<path d="M465 351h252" stroke="#192941"/>
+<text x="591" y="338" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">WeddingBouquet</text>
+<rect x="25" y="450" width="252" height="66" fill="#f3f7fc" stroke="#192941"/>
+<path d="M25 486h252" stroke="#192941"/>
+<text x="151" y="473" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">ThanksFlorist</text>
+<text x="35" y="505" font-family="Segoe UI, sans-serif" font-size="13"># CreateBouquet(): Bouquet</text>
+<rect x="465" y="450" width="252" height="45" fill="#f3f7fc" stroke="#192941"/>
+<path d="M465 486h252" stroke="#192941"/>
+<text x="591" y="473" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="15">ThanksBouquet</text>
+</svg>
